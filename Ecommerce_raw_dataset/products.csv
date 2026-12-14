@@ -1,0 +1,151 @@
+product_id,category,price
+P0001,Books,8.9
+P0002,Books,14.63
+P0003,Apparel,29.54
+P0004,Electronics,-1.0
+P0005,Sports & Outdoors,43.91
+P0006,Beauty,7.38
+P0007,Electronics,220.22
+P0008,Sports & Outdoors,244.79
+P0009,Sports & Outdoors,87.55
+P0010,Books,29.55
+P0011,Beauty,21.53
+P0012,Sports & Outdoors,118.49
+P0013,Toys,5.62
+P0014,Toys,20.17
+P0015,Beauty,30.52
+P0016,Apparel,40.14
+P0017,Toys,36.98
+P0018,Electronics,360.54
+P0019,Home & Kitchen,255.47
+P0020,Sports & Outdoors,113.16
+P0021,Electronics,664.87
+P0022,Sports & Outdoors,58.68
+P0023,Beauty,10.91
+P0024,Home & Kitchen,250.19
+P0025,Sports & Outdoors,355.33
+P0026,Home & Kitchen,176.59
+P0027,Books,7.43
+P0028,Books,12.98
+P0029,Home & Kitchen,295.68
+P0030,Toys,27.12
+P0031,Electronics,360.71
+P0032,Beauty,-1.0
+P0033,Home & Kitchen,55.49
+P0034,Home & Kitchen,69.18
+P0035,Home & Kitchen,212.93
+P0036,Books,27.68
+P0037,Sports & Outdoors,257.64
+P0038,Sports & Outdoors,294.36
+P0039,Apparel,74.72
+P0040,Home & Kitchen,296.94
+P0041,Books,29.09
+P0042,Apparel,105.85
+P0043,Toys,77.99
+P0044,Electronics,229.27
+P0045,Electronics,730.39
+P0046,Beauty,25.08
+P0047,Apparel,137.84
+P0048,Sports & Outdoors,-1.0
+P0049,Home & Kitchen,70.09
+P0050,Beauty,34.67
+P0051,Books,21.06
+P0052,Home & Kitchen,48.77
+P0053,Books,24.65
+P0054,Home & Kitchen,226.13
+P0055,Beauty,72.34
+P0056,Beauty,32.15
+P0057,Apparel,81.33
+P0058,Electronics,687.53
+P0059,Toys,15.42
+P0060,Books,10.6
+P0061,Books,19.78
+P0062,Electronics,364.75
+P0063,Sports & Outdoors,398.49
+P0064,Sports & Outdoors,108.05
+P0065,Sports & Outdoors,345.7
+P0066,Electronics,621.85
+P0067,Electronics,623.09
+P0068,Sports & Outdoors,302.84
+P0069,Toys,65.89
+P0070,Electronics,285.35
+P0071,Apparel,73.52
+P0072,Books,35.65
+P0073,Home & Kitchen,291.79
+P0074,Toys,21.97
+P0075,Electronics,787.35
+P0076,Home & Kitchen,253.77
+P0077,Sports & Outdoors,247.5
+P0078,Apparel,62.35
+P0079,Apparel,85.51
+P0080,Toys,92.63
+P0081,Electronics,551.08
+P0082,Beauty,6.46
+P0083,Home & Kitchen,264.59
+P0084,Toys,81.64
+P0085,Apparel,18.11
+P0086,Sports & Outdoors,379.31
+P0087,Electronics,666.76
+P0088,Toys,11.58
+P0089,Toys,55.61
+P0090,Apparel,27.97
+P0091,Beauty,76.01
+P0092,Apparel,47.11
+P0093,Toys,62.63
+P0094,Apparel,140.05
+P0095,Toys,74.34
+P0096,Apparel,109.81
+P0097,Beauty,79.64
+P0098,Books,18.07
+P0099,Sports & Outdoors,186.08
+P0100,Apparel,41.46
+P0101,Home & Kitchen,14.14
+P0102,Sports & Outdoors,99.74
+P0103,Apparel,11.01
+P0104,Books,27.09
+P0105,Apparel,19.44
+P0106,Electronics,777.88
+P0107,Electronics,477.32
+P0108,Home & Kitchen,203.34
+P0109,Apparel,85.49
+P0110,Books,37.74
+P0111,Sports & Outdoors,234.72
+P0112,Apparel,119.85
+P0113,Toys,43.67
+P0114,Electronics,114.33
+P0115,Beauty,31.57
+P0116,Beauty,40.03
+P0117,Books,6.9
+P0118,Books,39.45
+P0119,Electronics,82.73
+P0120,Books,16.88
+P0121,Toys,15.38
+P0122,Apparel,36.63
+P0123,Beauty,15.51
+P0124,Apparel,49.0
+P0125,Apparel,132.43
+P0126,Electronics,415.52
+P0127,Toys,86.32
+P0128,Electronics,74.01
+P0129,Sports & Outdoors,336.05
+P0130,Electronics,835.94
+P0131,Toys,27.46
+P0132,Beauty,41.42
+P0133,Apparel,131.05
+P0134,Electronics,173.23
+P0135,Electronics,887.22
+P0136,Home & Kitchen,278.54
+P0137,Toys,48.23
+P0138,Beauty,57.24
+P0139,Books,39.84
+P0140,Sports & Outdoors,268.13
+P0141,Beauty,16.61
+P0142,Home & Kitchen,71.57
+P0143,Electronics,533.89
+P0144,Sports & Outdoors,33.77
+P0145,Home & Kitchen,24.69
+P0146,Sports & Outdoors,195.95
+P0147,Toys,55.46
+P0148,Electronics,865.88
+P0149,Electronics,770.67
+P0150,Electronics,547.68
