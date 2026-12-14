@@ -1,0 +1,29 @@
+segment,acquisition_channel,user_count
+Cart Abandoner,Paid Search,136
+Cart Abandoner,Social Media,122
+Cart Abandoner,Direct,116
+Cart Abandoner,Organic Search,112
+Cart Abandoner,Referral,110
+Cart Abandoner,Email,96
+Cart Abandoner,UNKNOWN,18
+One-time Buyer,Paid Search,73
+One-time Buyer,Social Media,69
+One-time Buyer,Direct,65
+One-time Buyer,Email,58
+One-time Buyer,Referral,54
+One-time Buyer,Organic Search,54
+One-time Buyer,UNKNOWN,12
+Repeat Buyer,Referral,142
+Repeat Buyer,Email,142
+Repeat Buyer,Direct,133
+Repeat Buyer,Social Media,122
+Repeat Buyer,Organic Search,120
+Repeat Buyer,Paid Search,115
+Repeat Buyer,UNKNOWN,24
+Window Shopper,Organic Search,21
+Window Shopper,Referral,18
+Window Shopper,Direct,17
+Window Shopper,Social Media,16
+Window Shopper,Email,16
+Window Shopper,Paid Search,13
+Window Shopper,UNKNOWN,6
