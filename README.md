@@ -11,7 +11,7 @@ Where do users drop off in the view → add-to-cart → purchase funnel, and do 
 
 ## Dataset
 
-A synthetic e-commerce clickstream dataset I generated for this project (generator script included), so the data has realistic structure and known messiness to clean.
+Synthetic dataset (2,000 users, 94,816 events), generated with randomized user archetypes and intentional data-quality issues for cleaning practice.
 
 | Table | Rows | Description |
 |---|---|---|
@@ -20,7 +20,7 @@ A synthetic e-commerce clickstream dataset I generated for this project (generat
 | events | 94,816 | view / add_to_cart / remove_from_cart / purchase events |
 | products | 150 | category and price |
 
-> Because the data is synthetic, the patterns below reflect how it was generated. The project is a demonstration of the analysis workflow, not a claim about real-world e-commerce benchmarks.
+> The dataset is synthetic, so the patterns below reflect how it was generated. This project demonstrates the analysis workflow and does not make claims about real-world e-commerce benchmarks.
 
 ## Workflow
 
